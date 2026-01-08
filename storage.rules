@@ -1,0 +1,22 @@
+rules_version = '2';
+service firebase.storage {
+  match /b/{bucket}/o {
+    
+    // Product images - everyone can read, authenticated users can write
+    match /products/{imageId} {
+      allow read: if true; // Public read for product images
+      allow write: if request.auth != null; // Only authenticated users can upload
+    }
+    
+    // Profile images - everyone can read, only owner can write
+    match /profiles/{userId}/{imageId} {
+      allow read: if true;
+      allow write: if request.auth != null && request.auth.uid == userId;
+    }
+    
+    // Default deny for everything else
+    match /{allPaths=**} {
+      allow read, write: if false;
+    }
+  }
+}

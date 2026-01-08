@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "897776881126",
+    "project_id": "kouture-f7c7e",
+    "storage_bucket": "kouture-f7c7e.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:897776881126:android:cf75420c5d8246f401da27",
+        "android_client_info": {
+          "package_name": "com.example.kouture"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBW0FgZnnAD-xg5c7Vvw73MEVkp7OgQZJs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

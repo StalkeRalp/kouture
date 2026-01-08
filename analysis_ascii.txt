@@ -1,0 +1,51 @@
+Analyzing kouture...                                            
+
+warning - Unused import: 'screens/auth/login_screen.dart' - lib\main.dart:7:8 - unused_import
+   info - 'background' is deprecated and shouldn't be used. Use surface instead. This feature was deprecated after v3.18.0-0.1.pre - lib\main.dart:58:11 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\main.dart:97:52 - deprecated_member_use
+warning - Unused import: 'package:cloud_firestore/cloud_firestore.dart' - lib\models\order_log.dart:1:8 - unused_import
+warning - Unused import: '../../services/auth_service.dart' - lib\screens\client\home_screen.dart:4:8 - unused_import
+warning - Unused import: '../auth/login_screen.dart' - lib\screens\client\home_screen.dart:9:8 - unused_import
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\client\home_screen.dart:73:46 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\client\home_screen.dart:75:54 - deprecated_member_use
+  error - The getter 'home_outline_rounded' isn't defined for the type 'Icons' - lib\screens\client\home_screen.dart:80:57 - undefined_getter
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\client\home_screen.dart:104:59 - deprecated_member_use
+  error - The name 'ClientHomeScreen' isn't a type, so it can't be used as a type argument - lib\screens\client\home_tab.dart:111:85 - non_type_as_type_argument
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\client\home_tab.dart:324:26 - deprecated_member_use
+warning - Unused import: 'package:provider/provider.dart' - lib\screens\client\measurements_screen.dart:2:8 - unused_import
+warning - Unused import: 'package:uuid/uuid.dart' - lib\screens\client\measurements_screen.dart:4:8 - unused_import
+warning - Unused import: '../../models/order.dart' - lib\screens\client\measurements_screen.dart:7:8 - unused_import
+warning - Unused import: '../../services/auth_service.dart' - lib\screens\client\measurements_screen.dart:8:8 - unused_import
+warning - Unused import: '../../services/order_service.dart' - lib\screens\client\measurements_screen.dart:9:8 - unused_import
+warning - Unused import: '../appointment/book_appointment_screen.dart' - lib\screens\client\product_detail_screen.dart:12:8 - unused_import
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\client\product_detail_screen.dart:106:49 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\client\product_detail_screen.dart:130:66 - deprecated_member_use
+   info - Don't use 'BuildContext's across async gaps - lib\screens\client\product_detail_screen.dart:151:47 - use_build_context_synchronously
+   info - Don't use 'BuildContext's across async gaps - lib\screens\client\product_detail_screen.dart:152:54 - use_build_context_synchronously
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\client\product_detail_screen.dart:245:35 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\history\order_detail_screen.dart:71:51 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\history\order_detail_screen.dart:162:30 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\history\order_detail_screen.dart:164:49 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\history\order_detail_screen.dart:214:41 - deprecated_member_use
+   info - Don't use 'BuildContext's across async gaps, guarded by an unrelated 'mounted' check - lib\screens\history\order_detail_screen.dart:300:31 - use_build_context_synchronously
+warning - The value of the local variable 'success' isn't used - lib\screens\history\order_detail_screen.dart:335:21 - unused_local_variable
+   info - Don't use 'BuildContext's across async gaps, guarded by an unrelated 'mounted' check - lib\screens\history\order_detail_screen.dart:337:42 - use_build_context_synchronously
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\history\order_detail_screen.dart:367:22 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\history\order_detail_screen.dart:369:41 - deprecated_member_use
+warning - Unused import: '../../models/user.dart' - lib\screens\profile\edit_profile_screen.dart:10:8 - unused_import
+warning - The value of the local variable 'authService' isn't used - lib\screens\profile\edit_profile_screen.dart:83:11 - unused_local_variable
+warning - The declaration '_DashboardTab' isn't referenced - lib\screens\tailor\dashboard_screen.dart:102:7 - unused_element
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\tailor\measurement_book_screen.dart:93:48 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\tailor\measurement_book_screen.dart:99:52 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\tailor\measurement_book_screen.dart:129:32 - deprecated_member_use
+   info - Don't use 'BuildContext's across async gaps, guarded by an unrelated 'mounted' check - lib\screens\tailor\measurement_book_screen.dart:205:31 - use_build_context_synchronously
+   info - Don't use 'BuildContext's across async gaps, guarded by an unrelated 'mounted' check - lib\screens\tailor\measurement_book_screen.dart:207:38 - use_build_context_synchronously
+   info - Don't use 'BuildContext's across async gaps - lib\screens\tailor\modern_dashboard_tab.dart:26:49 - use_build_context_synchronously
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\tailor\modern_dashboard_tab.dart:253:19 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\tailor\modern_dashboard_tab.dart:254:19 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\tailor\modern_dashboard_tab.dart:261:24 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\tailor\modern_dashboard_tab.dart:333:39 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\tailor\modern_dashboard_tab.dart:352:35 - deprecated_member_use
+  error - Directives must appear before any declarations - lib\screens\tailor\orders_screen.dart:135:1 - directive_after_declaration
+  error - Expected to find ')' - lib\screens\tailor\orders_screen.dart:300:6 - expected_token
+
